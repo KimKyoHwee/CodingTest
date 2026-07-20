@@ -1,10 +1,10 @@
 # [level 3] 여행경로 - 43164 
 
-[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/43164) 
+[문제 링크](https://school.programmers.co.kr/learn/courses/30/lessons/43164?language=cpp) 
 
 ### 성능 요약
 
-메모리: 213 MB, 시간: 271.02 ms
+메모리: 4.89 MB, 시간: 0.02 ms
 
 ### 구분
 
@@ -16,7 +16,7 @@
 
 ### 제출 일자
 
-2024년 09월 20일 19:08:35
+2026년 07월 21일 00:40:42
 
 ### 문제 설명
 
